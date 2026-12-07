@@ -9,6 +9,18 @@ export default function Notes() {
             name: 'Fall 2026',
             courses: [
                 {
+                    code: 'CMPE 320',
+                    title: 'Fundamentals of Software Development',
+                    repository: 'https://www.cs.queensu.ca/undergraduate/courses/CISC-320',
+                    label: 'View course',
+                },
+                {
+                    code: 'CMPE 365',
+                    title: 'Algorithms I',
+                    repository: 'https://www.cs.queensu.ca/undergraduate/courses/CISC-365',
+                    label: 'View course',
+                },
+                {
                     code: 'ELEC 371',
                     title: 'Microprocessor Interfacing and Embedded Systems',
                     repository: '/documents/ELEC 371 Microprocessor Interfacing and Embedded Systems_bible.pdf',
