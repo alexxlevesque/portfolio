@@ -6,6 +6,16 @@ import ContourPlate from '@/components/plates/ContourPlate';
 export default function Notes() {
     const terms = [
         {
+            name: 'Fall 2026',
+            courses: [
+                {
+                    code: 'MTHE 326',
+                    title: 'Functions of a Complex Variable',
+                    repository: '/documents/MTHE 326 Functions of a Complex Variable_lectures.pdf',
+                },
+            ]
+        },
+        {
             name: 'Winter 2026',
             courses: [
                 {
