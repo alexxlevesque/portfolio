@@ -4,7 +4,7 @@ import Plate from '@/components/plates/Plate';
 import ContourPlate from '@/components/plates/ContourPlate';
 
 export default function Notes() {
-    const terms = [
+    const terms: { name: string; courses: { code: string; title: string; repository: string; label?: string }[] }[] = [
         {
             name: 'Fall 2026',
             courses: [
@@ -84,6 +84,17 @@ export default function Notes() {
                     repository: '/documents/MTHE 280 Advanced Calculus_lectures.pdf',
                 },
             ]
+        },
+        {
+            name: 'Fall 2024 – Winter 2025',
+            courses: [
+                {
+                    code: 'APSC',
+                    title: 'First-Year Engineering Common Core',
+                    repository: 'https://queensu-ca-public.courseleaf.com/engineering-applied-sciences/first-year-studies/',
+                    label: 'View courses',
+                },
+            ]
         }
     ];
 
@@ -121,7 +132,7 @@ export default function Notes() {
                                         <span className="text-lg leading-snug group-hover:underline decoration-ink-rose/60 decoration-1 underline-offset-4">{repo.title}</span>
                                         {/* Dotted leader running out to the page reference, as in a table of contents */}
                                         <span aria-hidden="true" className="hidden sm:block flex-1 min-w-8 border-b border-dotted border-ink/50" />
-                                        <span className="plate-label ml-auto shrink-0 text-ink/80">View PDF ↗</span>
+                                        <span className="plate-label ml-auto shrink-0 text-ink/80">{repo.label ?? 'View PDF'} ↗</span>
                                     </a>
                                 </li>
                             ))}
