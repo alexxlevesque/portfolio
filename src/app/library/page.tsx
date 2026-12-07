@@ -13,6 +13,11 @@ export default function Notes() {
                     title: 'Functions of a Complex Variable',
                     repository: '/documents/MTHE 326 Functions of a Complex Variable_lectures.pdf',
                 },
+                {
+                    code: 'MTHE 351',
+                    title: 'Probability I',
+                    repository: '/documents/MTHE 351 Probability I_lectures.pdf',
+                },
             ]
         },
         {
