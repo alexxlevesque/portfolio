@@ -9,6 +9,12 @@ export default function Notes() {
             name: 'Fall 2026',
             courses: [
                 {
+                    code: 'ELEC 371',
+                    title: 'Microprocessor Interfacing and Embedded Systems',
+                    repository: '/documents/ELEC 371 Microprocessor Interfacing and Embedded Systems_bible.pdf',
+                    label: 'View bible',
+                },
+                {
                     code: 'MTHE 326',
                     title: 'Functions of a Complex Variable',
                     repository: '/documents/MTHE 326 Functions of a Complex Variable_lectures.pdf',
