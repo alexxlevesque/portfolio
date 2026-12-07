@@ -27,6 +27,11 @@ export default function Notes() {
                     label: 'View bible',
                 },
                 {
+                    code: 'ENPH 334',
+                    title: 'Electronics for Applied Scientists',
+                    repository: '/documents/ENPH 334 Electronics for Applied Scientists_lectures.pdf',
+                },
+                {
                     code: 'MTHE 326',
                     title: 'Functions of a Complex Variable',
                     repository: '/documents/MTHE 326 Functions of a Complex Variable_lectures.pdf',
