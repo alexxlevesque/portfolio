@@ -23,23 +23,23 @@ export default function Notes() {
                 {
                     code: 'ELEC 371',
                     title: 'Microprocessor Interfacing and Embedded Systems',
-                    repository: '/documents/ELEC 371 Microprocessor Interfacing and Embedded Systems_bible.pdf',
+                    repository: '/documents/ELEC371_bible.pdf',
                     label: 'View bible',
                 },
                 {
                     code: 'ENPH 334',
                     title: 'Electronics for Applied Scientists',
-                    repository: '/documents/ENPH 334 Electronics for Applied Scientists_lectures.pdf',
+                    repository: '/documents/ENPH334_lectures.pdf',
                 },
                 {
                     code: 'MTHE 326',
                     title: 'Functions of a Complex Variable',
-                    repository: '/documents/MTHE 326 Functions of a Complex Variable_lectures.pdf',
+                    repository: '/documents/MTHE326_lectures.pdf',
                 },
                 {
                     code: 'MTHE 351',
                     title: 'Probability I',
-                    repository: '/documents/MTHE 351 Probability I_lectures.pdf',
+                    repository: '/documents/MTHE351_lectures.pdf',
                 },
             ]
         },
@@ -49,32 +49,32 @@ export default function Notes() {
                 {
                     code: 'CMPE 212',
                     title: 'Introduction to Computer Science II',
-                    repository: '/documents/CMPE 212 Introduction to Computer Science II_lectures.pdf',
+                    repository: '/documents/CMPE212_lectures.pdf',
                 },
                 {
                     code: 'ELEC 274',
                     title: 'Computer Architecture',
-                    repository: '/documents/ELEC 274 Computer Architecture_lectures.pdf',
+                    repository: '/documents/ELEC274_lectures.pdf',
                 },
                 {
                     code: 'ENPH 239',
                     title: 'Engineering Electricity and Magnetism',
-                    repository: '/documents/ENPH 239 Eng. Electricity and Magnetism_lectures.pdf',
+                    repository: '/documents/ENPH239_lectures.pdf',
                 },
                 {
                     code: 'MTHE 212',
                     title: 'Linear Algebra',
-                    repository: '/documents/MTHE 212 Linear Algebra_lectures.pdf',
+                    repository: '/documents/MTHE212_lectures.pdf',
                 },
                 {
                     code: 'MTHE 281',
                     title: 'Introduction to Real Analysis',
-                    repository: '/documents/MTHE 281 Introduction to Real Analysis_lectures.pdf',
+                    repository: '/documents/MTHE281_lectures.pdf',
                 },
                 {
                     code: 'PHIL 266',
                     title: 'Probability and Inductive Logic',
-                    repository: '/documents/PHIL 266 Probability and Inductive Logic_lectures.pdf',
+                    repository: '/documents/PHIL266_lectures.pdf',
                 },
             ]
         },
@@ -84,32 +84,32 @@ export default function Notes() {
                 {
                     code: 'APSC 221',
                     title: 'Economics and Business Practice for Engineers',
-                    repository: '/documents/APSC 221 Economics and Business Practice_lectures.pdf',
+                    repository: '/documents/APSC221_lectures.pdf',
                 },
                 {
                     code: 'ELEC 271',
                     title: 'Digital Systems',
-                    repository: '/documents/ELEC 271 Digital Systems_lectures.pdf',
+                    repository: '/documents/ELEC271_lectures.pdf',
                 },
                 {
                     code: 'ELEC 278',
                     title: 'Fundamentals of Information Structures',
-                    repository: '/documents/ELEC 278 Fundamentals Of Information Structures_lectures.pdf',
+                    repository: '/documents/ELEC278_lectures.pdf',
                 },
                 {
                     code: 'MTHE 217',
                     title: 'Algebraic Structures with Applications',
-                    repository: '/documents/MTHE 217 Algebraic Structures with Applications_lectures.pdf',
+                    repository: '/documents/MTHE217_lectures.pdf',
                 },
                 {
                     code: 'MTHE 237',
                     title: 'Differential Equations for Engineering Science',
-                    repository: '/documents/MTHE 237 Differential Equations for Engineering Science_lectures.pdf',
+                    repository: '/documents/MTHE237_lectures.pdf',
                 },
                 {
                     code: 'MTHE 280',
                     title: 'Advanced Calculus',
-                    repository: '/documents/MTHE 280 Advanced Calculus_lectures.pdf',
+                    repository: '/documents/MTHE280_lectures.pdf',
                 },
             ]
         },
