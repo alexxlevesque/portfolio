@@ -12,6 +12,7 @@ interface ProjectCardProps {
     constraints: string;
     description?: React.ReactNode;
     illustration?: React.ReactNode; // a small generated picture, rendered by the page on the server
+    labels?: [string, string, string]; // overrides the metadata labels, for projects that aren't software
 }
 
 export default function ProjectCard({
@@ -23,14 +24,15 @@ export default function ProjectCard({
     techStack,
     constraints,
     description,
-    illustration
+    illustration,
+    labels = ['Outcome', 'Tech Stack', 'Key Constraints']
 }: ProjectCardProps) {
     const [isExpanded, setIsExpanded] = useState(false);
 
     const metadata = [
-        ['Outcome', outcome],
-        ['Tech Stack', techStack],
-        ['Key Constraints', constraints],
+        [labels[0], outcome],
+        [labels[1], techStack],
+        [labels[2], constraints],
     ];
 
     return (

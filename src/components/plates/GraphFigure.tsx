@@ -1,7 +1,7 @@
 import { path, random, type Point } from './geometry';
 import YellowGlow from './YellowGlow';
 
-// The second brain as a graph view: eleven books, each ringed by the short idea notes taken from it,
+// The second brain as a graph view: books, each ringed by the short idea notes taken from it,
 // with a few ideas linked across books. The layout is a seeded force simulation, settled at build time.
 const W = 400;
 const H = 300;
@@ -88,7 +88,7 @@ export default function GraphFigure() {
         <svg
             viewBox={`0 0 ${W} ${H}`}
             role="img"
-            aria-label="Illustration: a graph view of eleven books, each surrounded by its idea notes, with some ideas linked across books."
+            aria-label="Illustration: a graph view of books, each surrounded by its idea notes, with some ideas linked across books."
             className="h-full w-full"
         >
             <YellowGlow id="brain-hub" cx={nodes[hub].p[0]} cy={nodes[hub].p[1]} r={70} seed={7} />

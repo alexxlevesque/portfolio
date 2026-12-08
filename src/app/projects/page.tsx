@@ -5,6 +5,23 @@ import StipplePlate from '@/components/plates/StipplePlate';
 import EnsembleFigure from '@/components/plates/EnsembleFigure';
 import SwarmFigure from '@/components/plates/SwarmFigure';
 import GraphFigure from '@/components/plates/GraphFigure';
+import PianoRollFigure from '@/components/plates/PianoRollFigure';
+
+// Artists I produced for, released and unreleased.
+const ARTISTS = [
+    'Killer Mike', 'Gunna', 'Roddy Ricch', 'Quavo', 'Offset', 'Polo G', 'Peso Pluma', 'Kodak Black', 'Wiz Khalifa',
+    'Skepta', 'Swae Lee', 'Trippie Redd', 'A Boogie wit da Hoodie', 'Lil Tjay', 'YoungBoy Never Broke Again',
+    'Joyner Lucas', 'JID', "Cam'ron", 'EST Gee', 'Yo Gotti', 'Young Nudy', 'Flo Milli', 'Nardo Wick', 'Project Pat',
+    'Duki', 'Santa Fe Klan', 'Pressa', 'TiaCorine', 'NoCap', 'Money Man', 'Lil Gotit', 'BigWalkDog', 'Kankan', '22Gz',
+    'Kyle Richh', 'That Mexican OT', 'MC Maneirinho', 'MC Kevin o Chris', 'Aaron May', 'WhyG',
+];
+
+const CLIPS = [
+    { title: 'ACT UP: Killer Mike, Young Nudy', note: 'Original brass composition, December 29, 2021', src: '/music/killermike.mp3' },
+    { title: 'G63: Polo G, Offset', note: 'Original composition, June 22, 2023', src: '/music/polog.mp3' },
+    { title: 'One More Summer: NoCap', note: 'Original guitar track, November 23, 2023', src: '/music/nocap.mp3' },
+    { title: 'PABLO: EST Gee, Yo Gotti', note: 'Original sample, February 6, 2024', src: '/music/estgee.mp3' },
+];
 
 export default function Projects() {
     return (
@@ -107,7 +124,7 @@ export default function Projects() {
                                 I write my reading notes in Obsidian, one idea per note, and publish the vault as a static site with Quartz. Each book page lists its ideas under its backlinks, so a reader can start from a book and follow its ideas into the other books they connect to.
                             </p>
                             <p>
-                                It covers eleven books so far, from Dale Carnegie&apos;s <em>How to Win Friends and Influence People</em> (1936) to Ryunosuke Koike&apos;s <em>The Practice of Not Thinking</em> (2010), including <em>Blink</em>, <em>The Black Swan</em>, <em>Atomic Habits</em> and <em>Naked Statistics</em>. The site has:
+                                It logs 25 books so far, from Dale Carnegie&apos;s <em>How to Win Friends and Influence People</em> (1936) to Michael Lewis&apos;s <em>Blockers</em> (2026), with over 150 idea notes drawn from 16 of them. The range runs from psychology (<em>Blink</em>, <em>Atomic Habits</em>, <em>Ego Is the Enemy</em>) through randomness and risk (<em>The Black Swan</em>, <em>Fooled by Randomness</em>, <em>Naked Statistics</em>) to markets (<em>A Random Walk Down Wall Street</em>, <em>Central Banking 101</em>, Hull&apos;s <em>Options, Futures, and Other Derivatives</em>), plus the whole Harry Potter series. The site has:
                             </p>
                             <ul className="list-disc ml-4 mt-2 space-y-2">
                                 <li><strong>Graph view:</strong> a map of every idea and how it connects across books.</li>
@@ -134,6 +151,47 @@ export default function Projects() {
                                     </svg>
                                     View Source Code
                                 </a>
+                            </div>
+                        </>
+                    }
+                />
+
+                <ProjectCard
+                    title="Music Production"
+                    status="COMPLETED"
+                    figure="Fig. II.4"
+                    labels={['Outcome', 'Business', 'Tools']}
+                    outcome="Records for internationally known rappers, released through labels including Columbia, Interscope and EMPIRE: a GRAMMY credit on Killer Mike's MICHAEL (Best Rap Album, 2024), songs with Polo G, Offset, Peso Pluma, Gunna, A Boogie, etc., and 100M+ streams across my discography, all produced during high school."
+                    techStack="Six revenue streams: royalties, publishing, beat sales, loop kit sales, paid email subscriptions and graphic design, over $100K CAD in total."
+                    constraints="Produced in FL Studio, with piano and guitar for original parts."
+                    illustration={<PianoRollFigure />}
+                    description={
+                        <>
+                            <p>
+                                I started posting beats on Instagram and YouTube during COVID in 2020. By 2022 I was cold-messaging ten producers, managers and artists every day and emailing my music to over 1,000 people. In 2023 I landed my first songs with major artists, and in 2024 <em>MICHAEL</em>, with my track &quot;ACT UP&quot; on the deluxe edition, won Best Rap Album at the 66th GRAMMY Awards.
+                            </p>
+                            <p>
+                                Most of my placements came from persistence: one key connection only answered after I had emailed him again and again, until the work convinced him. In first year I moved into engineering and finance. I still make music, just not for the industry.
+                            </p>
+
+                            <div className="space-y-4 pt-2">
+                                <p className="plate-label text-ink/80">Listen</p>
+                                {CLIPS.map((clip) => (
+                                    <div key={clip.src} className="grid gap-2 sm:grid-cols-[1fr_auto] sm:items-center sm:gap-6">
+                                        <div>
+                                            <p className="font-medium">{clip.title}</p>
+                                            <p className="text-base text-ink/70">{clip.note}</p>
+                                        </div>
+                                        <audio controls preload="none" src={clip.src} className="w-full sm:w-72" />
+                                    </div>
+                                ))}
+                            </div>
+
+                            <div className="pt-4">
+                                <p className="plate-label text-ink-rose mb-3">Artists I&apos;ve produced for</p>
+                                <ul className="columns-2 gap-6 text-base leading-relaxed sm:columns-3">
+                                    {ARTISTS.map((name) => <li key={name}>{name}</li>)}
+                                </ul>
                             </div>
                         </>
                     }
