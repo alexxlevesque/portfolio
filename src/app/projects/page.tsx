@@ -20,7 +20,6 @@ const CLIPS = [
     { title: 'ACT UP: Killer Mike, Young Nudy', note: 'Original brass composition, December 29, 2021', src: '/music/killermike.mp3' },
     { title: 'G63: Polo G, Offset', note: 'Original composition, June 22, 2023', src: '/music/polog.mp3' },
     { title: 'One More Summer: NoCap', note: 'Original guitar track, November 23, 2023', src: '/music/nocap.mp3' },
-    { title: 'PABLO: EST Gee, Yo Gotti', note: 'Original sample, February 6, 2024', src: '/music/estgee.mp3' },
 ];
 
 export default function Projects() {
