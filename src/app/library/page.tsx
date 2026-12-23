@@ -10,6 +10,18 @@ export default function Notes() {
         name: 'Books',
         courses: [
             {
+                code: 'ELEC 371',
+                title: 'Microprocessors: The Course as a Story',
+                repository: '/documents/ELEC371_book.pdf',
+                label: 'View book',
+            },
+            {
+                code: 'MTHE 281',
+                title: 'Real Analysis: The Course as a Story',
+                repository: '/documents/MTHE281_book.pdf',
+                label: 'View book',
+            },
+            {
                 code: 'MTHE 326',
                 title: 'Complex Analysis: The Course as a Story',
                 repository: '/documents/MTHE326_book.pdf',
