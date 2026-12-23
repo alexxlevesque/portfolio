@@ -4,7 +4,27 @@ import Plate from '@/components/plates/Plate';
 import ContourPlate from '@/components/plates/ContourPlate';
 
 export default function Notes() {
-    const terms: { name: string; courses: { code: string; title: string; repository: string; label?: string }[] }[] = [
+    type Section = { name: string; courses: { code: string; title: string; repository: string; label?: string }[] };
+
+    const books: Section = {
+        name: 'Books',
+        courses: [
+            {
+                code: 'MTHE 326',
+                title: 'Complex Analysis: The Course as a Story',
+                repository: '/documents/MTHE326_book.pdf',
+                label: 'View book',
+            },
+            {
+                code: 'MTHE 351',
+                title: 'Probability: The Course as a Story',
+                repository: '/documents/MTHE351_book.pdf',
+                label: 'View book',
+            },
+        ],
+    };
+
+    const terms: Section[] = [
         {
             name: 'Fall 2026',
             courses: [
@@ -37,21 +57,9 @@ export default function Notes() {
                     repository: '/documents/MTHE326_lectures.pdf',
                 },
                 {
-                    code: 'MTHE 326',
-                    title: 'Complex Analysis: The Course as a Story',
-                    repository: '/documents/MTHE326_book.pdf',
-                    label: 'View book',
-                },
-                {
                     code: 'MTHE 351',
                     title: 'Probability I',
                     repository: '/documents/MTHE351_lectures.pdf',
-                },
-                {
-                    code: 'MTHE 351',
-                    title: 'Probability: The Course as a Story',
-                    repository: '/documents/MTHE351_book.pdf',
-                    label: 'View book',
                 },
             ]
         },
@@ -144,7 +152,7 @@ export default function Notes() {
                 kicker="Lecture notes"
                 title="Notes"
             >
-                <ContourPlate terms={terms.map((term) => ({ name: term.name, codes: Array.from(new Set(term.courses.map((course) => course.code))) }))} />
+                <ContourPlate terms={terms.map((term) => ({ name: term.name, codes: term.courses.map((course) => course.code) }))} />
             </Plate>
 
             {/* Header */}
@@ -156,12 +164,12 @@ export default function Notes() {
 
             {/* Notes Section */}
             <section className="space-y-12">
-                {terms.map((term) => (
+                {[books, ...terms].map((term) => (
                     <div key={term.name} className="space-y-2">
                         <h3 className="plate-heading">{term.name}</h3>
                         <ol>
                             {term.courses.map((repo) => (
-                                <li key={repo.repository}>
+                                <li key={repo.code}>
                                     <a
                                         href={repo.repository}
                                         target="_blank"
