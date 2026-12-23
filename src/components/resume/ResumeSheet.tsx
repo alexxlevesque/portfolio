@@ -100,7 +100,7 @@ export default function ResumeSheet() {
             </Section>
 
             <Section numeral="II" title="Experience">
-                <Entry title="Scotiabank" right="Toronto, ON" sub="Incoming Sales & Trading Summer Analyst" subRight="Apr 2027 – Aug 2027" />
+                <Entry title="Scotiabank" right="Toronto, ON" sub="Incoming Sales & Trading Summer Analyst" subRight="Apr 2027 – Sep 2027" />
                 <Entry title="Scotiabank" right="Toronto, ON" sub="Data Science Intern" subRight="May 2026 – Aug 2026">
                     <Item>Designed and deployed an end-to-end, concurrent LLM parsing pipeline for unstructured audit files using Vertex AI and OpenPyXL, cutting manual effort by <b className="font-semibold">25%+</b> while holding processing time near-constant as file volume scaled</Item>
                     <Item>Reduced <b className="font-semibold">$2M+</b> in tech-risk loss exposure by building an HDBSCAN clustering pipeline, tuning it to minimize cluster overlap while cutting LLM calls by <b className="font-semibold">66.7%</b>, and proposing targeted control improvements to senior executives</Item>
