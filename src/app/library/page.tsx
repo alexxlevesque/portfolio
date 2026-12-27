@@ -6,36 +6,6 @@ import ContourPlate from '@/components/plates/ContourPlate';
 export default function Notes() {
     type Section = { name: string; courses: { code: string; title: string; repository: string; label?: string }[] };
 
-    const books: Section = {
-        name: 'Books',
-        courses: [
-            {
-                code: 'ELEC 371',
-                title: 'Microprocessors: The Course as a Story',
-                repository: '/documents/ELEC371_book.pdf',
-                label: 'View book',
-            },
-            {
-                code: 'MTHE 281',
-                title: 'Real Analysis: The Course as a Story',
-                repository: '/documents/MTHE281_book.pdf',
-                label: 'View book',
-            },
-            {
-                code: 'MTHE 326',
-                title: 'Complex Analysis: The Course as a Story',
-                repository: '/documents/MTHE326_book.pdf',
-                label: 'View book',
-            },
-            {
-                code: 'MTHE 351',
-                title: 'Probability: The Course as a Story',
-                repository: '/documents/MTHE351_book.pdf',
-                label: 'View book',
-            },
-        ],
-    };
-
     const terms: Section[] = [
         {
             name: 'Fall 2026',
@@ -176,7 +146,7 @@ export default function Notes() {
 
             {/* Notes Section */}
             <section className="space-y-12">
-                {[books, ...terms].map((term) => (
+                {terms.map((term) => (
                     <div key={term.name} className="space-y-2">
                         <h3 className="plate-heading">{term.name}</h3>
                         <ol>
